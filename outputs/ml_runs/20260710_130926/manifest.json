@@ -1,0 +1,9 @@
+{
+  "run_id": "20260710_130926",
+  "timestamp_utc": "2026-07-10T13:09:26.951082",
+  "dataset_path": "/Users/nyerra/Downloads/credit_approval_dataops/data/credit_approval.csv",
+  "records": "690",
+  "train_records": "483",
+  "test_records": "207",
+  "best_model": "random_forest"
+}

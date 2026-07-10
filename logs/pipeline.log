@@ -1,0 +1,85 @@
+2026-07-09 17:50:17,795 | INFO | DataOps run started | run_id=20260709_122017
+2026-07-09 17:50:17,795 | INFO | Data Ingestion: reading dataset from /Users/nyerra/Downloads/credit_approval.csv
+2026-07-09 17:50:17,799 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-09 17:50:17,799 | INFO | Data Pre-processing: starting
+2026-07-09 17:51:08,390 | INFO | DataOps run started | run_id=20260709_122108
+2026-07-09 17:51:08,391 | INFO | Data Ingestion: reading dataset from /Users/nyerra/Downloads/credit_approval.csv
+2026-07-09 17:51:08,398 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-09 17:51:08,398 | INFO | Data Pre-processing: starting
+2026-07-09 17:51:08,413 | INFO | Data Pre-processing: completed
+2026-07-09 17:51:08,413 | INFO | EDA: starting
+2026-07-09 17:51:23,500 | INFO | DataOps run started | run_id=20260709_122123
+2026-07-09 17:51:23,501 | INFO | Data Ingestion: reading dataset from /Users/nyerra/Downloads/credit_approval.csv
+2026-07-09 17:51:23,507 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-09 17:51:23,507 | INFO | Data Pre-processing: starting
+2026-07-09 17:51:23,521 | INFO | Data Pre-processing: completed
+2026-07-09 17:51:23,522 | INFO | EDA: starting
+2026-07-09 17:51:25,474 | INFO | EDA: completed
+2026-07-09 17:51:25,477 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122123/summary_stats.csv
+2026-07-09 17:51:25,478 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122123/missing_values.csv
+2026-07-09 17:51:25,479 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122123/dtypes.csv
+2026-07-09 17:51:25,481 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122123/preprocessed_preview.csv
+2026-07-09 17:51:25,481 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122123/numeric_correlation.csv
+2026-07-09 17:51:25,482 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122123/categorical_target_association.csv
+2026-07-09 17:51:25,483 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122123/binned_preview.csv
+2026-07-09 17:51:25,484 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122123/feature_importance.csv
+2026-07-09 17:51:25,484 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122123/ml_metrics.csv
+2026-07-09 17:51:25,485 | INFO | Saved run manifest: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122123/manifest.json
+2026-07-09 17:51:25,485 | INFO | DataOps run completed | run_id=20260709_122123
+2026-07-09 17:52:10,294 | INFO | DataOps run started | run_id=20260709_122210
+2026-07-09 17:52:10,294 | INFO | Data Ingestion: reading dataset from /Users/nyerra/Downloads/credit_approval.csv
+2026-07-09 17:52:10,301 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-09 17:52:10,301 | INFO | Data Pre-processing: starting
+2026-07-09 17:52:10,316 | INFO | Data Pre-processing: completed
+2026-07-09 17:52:10,316 | INFO | EDA: starting
+2026-07-09 17:52:11,377 | INFO | EDA: completed
+2026-07-09 17:52:11,379 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122210/summary_stats.csv
+2026-07-09 17:52:11,379 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122210/missing_values.csv
+2026-07-09 17:52:11,380 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122210/dtypes.csv
+2026-07-09 17:52:11,380 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122210/preprocessed_preview.csv
+2026-07-09 17:52:11,381 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122210/numeric_correlation.csv
+2026-07-09 17:52:11,381 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122210/categorical_target_association.csv
+2026-07-09 17:52:11,381 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122210/binned_preview.csv
+2026-07-09 17:52:11,382 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122210/feature_importance.csv
+2026-07-09 17:52:11,382 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122210/ml_metrics.csv
+2026-07-09 17:52:11,383 | INFO | Saved run manifest: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122210/manifest.json
+2026-07-09 17:52:11,383 | INFO | DataOps run completed | run_id=20260709_122210
+2026-07-09 17:52:11,383 | INFO | Scheduled run success: {'run_id': '20260709_122210', 'run_dir': '/Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260709_122210'}
+2026-07-09 17:52:11,383 | INFO | Scheduler started. Pipeline will run every 2 minutes.
+2026-07-10 18:33:16,450 | INFO | DataOps run started | run_id=20260710_130316
+2026-07-10 18:33:16,451 | INFO | Data Ingestion: reading dataset from /Users/nyerra/Downloads/credit_approval.csv
+2026-07-10 18:33:16,460 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-10 18:33:16,461 | INFO | Data Pre-processing: starting
+2026-07-10 18:33:16,479 | INFO | Data Pre-processing: completed
+2026-07-10 18:33:16,479 | INFO | EDA: starting
+2026-07-10 18:33:17,604 | INFO | EDA: completed
+2026-07-10 18:33:17,607 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130316/summary_stats.csv
+2026-07-10 18:33:17,608 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130316/missing_values.csv
+2026-07-10 18:33:17,609 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130316/dtypes.csv
+2026-07-10 18:33:17,610 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130316/preprocessed_preview.csv
+2026-07-10 18:33:17,611 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130316/numeric_correlation.csv
+2026-07-10 18:33:17,612 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130316/categorical_target_association.csv
+2026-07-10 18:33:17,612 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130316/binned_preview.csv
+2026-07-10 18:33:17,613 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130316/feature_importance.csv
+2026-07-10 18:33:17,613 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130316/ml_metrics.csv
+2026-07-10 18:33:17,614 | INFO | Saved run manifest: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130316/manifest.json
+2026-07-10 18:33:17,615 | INFO | DataOps run completed | run_id=20260710_130316
+2026-07-10 18:33:17,615 | INFO | Prefect run success: {'run_id': '20260710_130316', 'run_dir': '/Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130316'}
+2026-07-10 18:39:18,402 | INFO | DataOps run started | run_id=20260710_130918
+2026-07-10 18:39:18,402 | INFO | Data Ingestion: reading dataset from /Users/nyerra/Downloads/credit_approval_dataops/data/credit_approval.csv
+2026-07-10 18:39:18,406 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-10 18:39:18,406 | INFO | Data Pre-processing: starting
+2026-07-10 18:39:18,418 | INFO | Data Pre-processing: completed
+2026-07-10 18:39:18,418 | INFO | EDA: starting
+2026-07-10 18:39:19,445 | INFO | EDA: completed
+2026-07-10 18:39:19,447 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/summary_stats.csv
+2026-07-10 18:39:19,448 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/missing_values.csv
+2026-07-10 18:39:19,449 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/dtypes.csv
+2026-07-10 18:39:19,449 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/preprocessed_preview.csv
+2026-07-10 18:39:19,450 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/numeric_correlation.csv
+2026-07-10 18:39:19,450 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/categorical_target_association.csv
+2026-07-10 18:39:19,451 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/binned_preview.csv
+2026-07-10 18:39:19,451 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/feature_importance.csv
+2026-07-10 18:39:19,452 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/ml_metrics.csv
+2026-07-10 18:39:19,452 | INFO | Saved run manifest: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/manifest.json
+2026-07-10 18:39:19,453 | INFO | DataOps run completed | run_id=20260710_130918

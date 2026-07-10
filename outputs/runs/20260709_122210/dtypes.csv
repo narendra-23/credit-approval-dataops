@@ -1,0 +1,17 @@
+,dtype
+gender,object
+age,float64
+debt,float64
+married,object
+bank_customer,object
+education_level,object
+ethnicity,object
+years_employed,float64
+prior_default,object
+employed,object
+credit_score,int64
+drivers_license,object
+citizen,object
+zip_code,float64
+income,int64
+approved,int64

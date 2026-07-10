@@ -1,0 +1,22 @@
+2026-07-09 17:55:39,927 | INFO | ML run started | run_id=20260709_122539
+2026-07-09 17:55:39,927 | INFO | Data Ingestion: reading dataset from /Users/nyerra/Downloads/credit_approval.csv
+2026-07-09 17:55:39,934 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-09 17:55:39,934 | INFO | Data Pre-processing: starting
+2026-07-09 17:55:39,951 | INFO | Data Pre-processing: completed
+2026-07-09 17:55:39,954 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-09 17:55:39,954 | INFO | Training model=logistic_regression
+2026-07-09 17:55:40,123 | INFO | Saved model=logistic_regression at /Users/nyerra/Downloads/credit_approval_dataops/outputs/models/20260709_122539_logistic_regression.joblib
+2026-07-09 17:55:40,123 | INFO | Training model=random_forest
+2026-07-09 17:55:40,504 | INFO | Saved model=random_forest at /Users/nyerra/Downloads/credit_approval_dataops/outputs/models/20260709_122539_random_forest.joblib
+2026-07-09 17:55:40,508 | INFO | ML run completed | run_id=20260709_122539 | best_model=random_forest
+2026-07-10 18:39:26,347 | INFO | ML run started | run_id=20260710_130926
+2026-07-10 18:39:26,348 | INFO | Data Ingestion: reading dataset from /Users/nyerra/Downloads/credit_approval_dataops/data/credit_approval.csv
+2026-07-10 18:39:26,352 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-10 18:39:26,352 | INFO | Data Pre-processing: starting
+2026-07-10 18:39:26,364 | INFO | Data Pre-processing: completed
+2026-07-10 18:39:26,366 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-10 18:39:26,366 | INFO | Training model=logistic_regression
+2026-07-10 18:39:26,505 | INFO | Saved model=logistic_regression at /Users/nyerra/Downloads/credit_approval_dataops/outputs/models/20260710_130926_logistic_regression.joblib
+2026-07-10 18:39:26,505 | INFO | Training model=random_forest
+2026-07-10 18:39:26,943 | INFO | Saved model=random_forest at /Users/nyerra/Downloads/credit_approval_dataops/outputs/models/20260710_130926_random_forest.joblib
+2026-07-10 18:39:26,951 | INFO | ML run completed | run_id=20260710_130926 | best_model=random_forest

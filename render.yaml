@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: credit-approval-api
+    env: python
+    plan: free
+    rootDir: credit_approval_dataops
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m uvicorn api.app:app --host 0.0.0.0 --port $PORT
+    autoDeploy: true
+
+  - type: web
+    name: credit-approval-dashboard
+    env: python
+    plan: free
+    rootDir: credit_approval_dataops
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m streamlit run dashboard/app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    autoDeploy: true
+
+  - type: worker
+    name: credit-approval-scheduler
+    env: python
+    plan: free
+    rootDir: credit_approval_dataops
+    buildCommand: pip install -r requirements.txt
+    startCommand: python src/scheduler.py
+    autoDeploy: true
