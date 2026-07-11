@@ -261,17 +261,6 @@ python src/fetch_api_details.py
 
 The script prints 7 API-derived details, which satisfies the requirement of at least four.
 
-## Submission Support (Guideline a)
-
-For your `<groupid>.docx` or `<groupid>.pdf`, include screenshots of:
-
-- Data pipeline outputs from dashboard
-- ML pipeline comparison and best model metrics
-- FastAPI docs page (`/docs`)
-- API response from `/application/details` or output of `src/fetch_api_details.py`
-
-Also include each member's qualitative and percentage contribution.
-
 ## Cloud Hosting (Website + APIs + Scheduler)
 
 This project includes `render.yaml` for one-click Render deployment.
