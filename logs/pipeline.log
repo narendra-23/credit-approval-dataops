@@ -83,3 +83,423 @@
 2026-07-10 18:39:19,452 | INFO | Saved artifact: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/ml_metrics.csv
 2026-07-10 18:39:19,452 | INFO | Saved run manifest: /Users/nyerra/Downloads/credit_approval_dataops/outputs/runs/20260710_130918/manifest.json
 2026-07-10 18:39:19,453 | INFO | DataOps run completed | run_id=20260710_130918
+2026-07-11 16:14:42,968 | INFO | DataOps run started | run_id=20260711_104442
+2026-07-11 16:14:42,968 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 16:14:42,981 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 16:14:42,981 | INFO | Data Pre-processing: starting
+2026-07-11 16:14:43,000 | INFO | Data Pre-processing: completed
+2026-07-11 16:14:43,000 | INFO | EDA: starting
+2026-07-11 16:14:45,250 | INFO | EDA: completed
+2026-07-11 16:14:45,254 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_104442/summary_stats.csv
+2026-07-11 16:14:45,255 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_104442/missing_values.csv
+2026-07-11 16:14:45,255 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_104442/dtypes.csv
+2026-07-11 16:14:45,256 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_104442/preprocessed_preview.csv
+2026-07-11 16:14:45,257 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_104442/numeric_correlation.csv
+2026-07-11 16:14:45,257 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_104442/categorical_target_association.csv
+2026-07-11 16:14:45,258 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_104442/binned_preview.csv
+2026-07-11 16:14:45,258 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_104442/feature_importance.csv
+2026-07-11 16:14:45,259 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_104442/ml_metrics.csv
+2026-07-11 16:14:45,259 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_104442/manifest.json
+2026-07-11 16:14:45,260 | INFO | DataOps run completed | run_id=20260711_104442
+2026-07-11 16:14:45,260 | INFO | Prefect run success: {'run_id': '20260711_104442', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_104442'}
+2026-07-11 16:38:31,225 | INFO | DataOps run started | run_id=20260711_110831
+2026-07-11 16:38:31,226 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 16:38:31,235 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 16:38:31,235 | INFO | Data Pre-processing: starting
+2026-07-11 16:38:31,252 | INFO | Data Pre-processing: completed
+2026-07-11 16:38:31,253 | INFO | EDA: starting
+2026-07-11 16:38:33,561 | INFO | EDA: completed
+2026-07-11 16:38:33,565 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_110831/summary_stats.csv
+2026-07-11 16:38:33,565 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_110831/missing_values.csv
+2026-07-11 16:38:33,566 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_110831/dtypes.csv
+2026-07-11 16:38:33,566 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_110831/preprocessed_preview.csv
+2026-07-11 16:38:33,567 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_110831/numeric_correlation.csv
+2026-07-11 16:38:33,567 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_110831/categorical_target_association.csv
+2026-07-11 16:38:33,568 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_110831/binned_preview.csv
+2026-07-11 16:38:33,568 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_110831/feature_importance.csv
+2026-07-11 16:38:33,568 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_110831/ml_metrics.csv
+2026-07-11 16:38:33,568 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_110831/manifest.json
+2026-07-11 16:38:33,569 | INFO | DataOps run completed | run_id=20260711_110831
+2026-07-11 16:48:26,454 | INFO | DataOps run started | run_id=20260711_111826
+2026-07-11 16:48:26,455 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 16:48:26,465 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 16:48:26,465 | INFO | Data Pre-processing: starting
+2026-07-11 16:48:26,506 | INFO | Data Pre-processing: completed
+2026-07-11 16:48:26,506 | INFO | EDA: starting
+2026-07-11 16:48:29,355 | INFO | EDA: completed
+2026-07-11 16:48:29,362 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_111826/summary_stats.csv
+2026-07-11 16:48:29,364 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_111826/missing_values.csv
+2026-07-11 16:48:29,365 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_111826/dtypes.csv
+2026-07-11 16:48:29,366 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_111826/preprocessed_preview.csv
+2026-07-11 16:48:29,367 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_111826/numeric_correlation.csv
+2026-07-11 16:48:29,368 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_111826/categorical_target_association.csv
+2026-07-11 16:48:29,369 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_111826/binned_preview.csv
+2026-07-11 16:48:29,370 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_111826/feature_importance.csv
+2026-07-11 16:48:29,371 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_111826/ml_metrics.csv
+2026-07-11 16:48:29,372 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_111826/manifest.json
+2026-07-11 16:48:29,373 | INFO | DataOps run completed | run_id=20260711_111826
+2026-07-11 16:50:35,688 | INFO | Starting Prefect deployment. Flow will run every 2 minutes.
+2026-07-11 16:54:03,482 | INFO | Starting Prefect deployment. Flow will run every 2 minutes.
+2026-07-11 16:54:21,780 | INFO | DataOps run started | run_id=20260711_112421
+2026-07-11 16:54:21,781 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 16:54:21,790 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 16:54:21,790 | INFO | Data Pre-processing: starting
+2026-07-11 16:54:21,814 | INFO | Data Pre-processing: completed
+2026-07-11 16:54:21,814 | INFO | EDA: starting
+2026-07-11 16:54:24,184 | INFO | EDA: completed
+2026-07-11 16:54:24,189 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112421/summary_stats.csv
+2026-07-11 16:54:24,190 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112421/missing_values.csv
+2026-07-11 16:54:24,191 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112421/dtypes.csv
+2026-07-11 16:54:24,193 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112421/preprocessed_preview.csv
+2026-07-11 16:54:24,194 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112421/numeric_correlation.csv
+2026-07-11 16:54:24,195 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112421/categorical_target_association.csv
+2026-07-11 16:54:24,196 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112421/binned_preview.csv
+2026-07-11 16:54:24,197 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112421/feature_importance.csv
+2026-07-11 16:54:24,197 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112421/ml_metrics.csv
+2026-07-11 16:54:24,198 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112421/manifest.json
+2026-07-11 16:54:24,199 | INFO | DataOps run completed | run_id=20260711_112421
+2026-07-11 16:55:49,150 | INFO | Starting Prefect deployment. Flow will run every 2 minutes.
+2026-07-11 16:57:08,511 | INFO | DataOps run started | run_id=20260711_112708
+2026-07-11 16:57:08,512 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 16:57:08,522 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 16:57:08,523 | INFO | Data Pre-processing: starting
+2026-07-11 16:57:08,545 | INFO | Data Pre-processing: completed
+2026-07-11 16:57:08,545 | INFO | EDA: starting
+2026-07-11 16:57:11,304 | INFO | EDA: completed
+2026-07-11 16:57:11,322 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112708/summary_stats.csv
+2026-07-11 16:57:11,324 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112708/missing_values.csv
+2026-07-11 16:57:11,325 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112708/dtypes.csv
+2026-07-11 16:57:11,328 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112708/preprocessed_preview.csv
+2026-07-11 16:57:11,330 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112708/numeric_correlation.csv
+2026-07-11 16:57:11,332 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112708/categorical_target_association.csv
+2026-07-11 16:57:11,333 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112708/binned_preview.csv
+2026-07-11 16:57:11,335 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112708/feature_importance.csv
+2026-07-11 16:57:11,336 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112708/ml_metrics.csv
+2026-07-11 16:57:11,338 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112708/manifest.json
+2026-07-11 16:57:11,339 | INFO | DataOps run completed | run_id=20260711_112708
+2026-07-11 16:57:11,340 | INFO | Prefect run success: {'run_id': '20260711_112708', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112708'}
+2026-07-11 16:59:21,029 | INFO | Starting Prefect deployment. Flow will run every 2 minutes.
+2026-07-11 16:59:56,230 | INFO | DataOps run started | run_id=20260711_112956
+2026-07-11 16:59:56,232 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 16:59:56,250 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 16:59:56,250 | INFO | Data Pre-processing: starting
+2026-07-11 16:59:56,279 | INFO | Data Pre-processing: completed
+2026-07-11 16:59:56,279 | INFO | EDA: starting
+2026-07-11 16:59:59,388 | INFO | EDA: completed
+2026-07-11 16:59:59,396 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112956/summary_stats.csv
+2026-07-11 16:59:59,398 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112956/missing_values.csv
+2026-07-11 16:59:59,399 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112956/dtypes.csv
+2026-07-11 16:59:59,402 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112956/preprocessed_preview.csv
+2026-07-11 16:59:59,403 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112956/numeric_correlation.csv
+2026-07-11 16:59:59,405 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112956/categorical_target_association.csv
+2026-07-11 16:59:59,407 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112956/binned_preview.csv
+2026-07-11 16:59:59,411 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112956/feature_importance.csv
+2026-07-11 16:59:59,412 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112956/ml_metrics.csv
+2026-07-11 16:59:59,414 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112956/manifest.json
+2026-07-11 16:59:59,415 | INFO | DataOps run completed | run_id=20260711_112956
+2026-07-11 16:59:59,417 | INFO | Prefect run success: {'run_id': '20260711_112956', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_112956'}
+2026-07-11 17:01:26,760 | INFO | DataOps run started | run_id=20260711_113126
+2026-07-11 17:01:26,761 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:01:26,774 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:01:26,775 | INFO | Data Pre-processing: starting
+2026-07-11 17:01:26,803 | INFO | Data Pre-processing: completed
+2026-07-11 17:01:26,804 | INFO | EDA: starting
+2026-07-11 17:01:30,173 | INFO | EDA: completed
+2026-07-11 17:01:30,184 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113126/summary_stats.csv
+2026-07-11 17:01:30,187 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113126/missing_values.csv
+2026-07-11 17:01:30,189 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113126/dtypes.csv
+2026-07-11 17:01:30,192 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113126/preprocessed_preview.csv
+2026-07-11 17:01:30,195 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113126/numeric_correlation.csv
+2026-07-11 17:01:30,197 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113126/categorical_target_association.csv
+2026-07-11 17:01:30,199 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113126/binned_preview.csv
+2026-07-11 17:01:30,201 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113126/feature_importance.csv
+2026-07-11 17:01:30,203 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113126/ml_metrics.csv
+2026-07-11 17:01:30,205 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113126/manifest.json
+2026-07-11 17:01:30,206 | INFO | DataOps run completed | run_id=20260711_113126
+2026-07-11 17:01:30,207 | INFO | Prefect run success: {'run_id': '20260711_113126', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113126'}
+2026-07-11 17:03:29,013 | INFO | DataOps run started | run_id=20260711_113329
+2026-07-11 17:03:29,014 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:03:29,027 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:03:29,027 | INFO | Data Pre-processing: starting
+2026-07-11 17:03:29,051 | INFO | Data Pre-processing: completed
+2026-07-11 17:03:29,052 | INFO | EDA: starting
+2026-07-11 17:03:32,492 | INFO | EDA: completed
+2026-07-11 17:03:32,500 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113329/summary_stats.csv
+2026-07-11 17:03:32,502 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113329/missing_values.csv
+2026-07-11 17:03:32,504 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113329/dtypes.csv
+2026-07-11 17:03:32,507 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113329/preprocessed_preview.csv
+2026-07-11 17:03:32,508 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113329/numeric_correlation.csv
+2026-07-11 17:03:32,510 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113329/categorical_target_association.csv
+2026-07-11 17:03:32,512 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113329/binned_preview.csv
+2026-07-11 17:03:32,514 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113329/feature_importance.csv
+2026-07-11 17:03:32,516 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113329/ml_metrics.csv
+2026-07-11 17:03:32,517 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113329/manifest.json
+2026-07-11 17:03:32,518 | INFO | DataOps run completed | run_id=20260711_113329
+2026-07-11 17:03:32,519 | INFO | Prefect run success: {'run_id': '20260711_113329', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113329'}
+2026-07-11 17:05:22,504 | INFO | DataOps run started | run_id=20260711_113522
+2026-07-11 17:05:22,506 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:05:22,523 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:05:22,525 | INFO | Data Pre-processing: starting
+2026-07-11 17:05:22,557 | INFO | Data Pre-processing: completed
+2026-07-11 17:05:22,557 | INFO | EDA: starting
+2026-07-11 17:05:26,154 | INFO | EDA: completed
+2026-07-11 17:05:26,166 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113522/summary_stats.csv
+2026-07-11 17:05:26,168 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113522/missing_values.csv
+2026-07-11 17:05:26,170 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113522/dtypes.csv
+2026-07-11 17:05:26,173 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113522/preprocessed_preview.csv
+2026-07-11 17:05:26,175 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113522/numeric_correlation.csv
+2026-07-11 17:05:26,177 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113522/categorical_target_association.csv
+2026-07-11 17:05:26,179 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113522/binned_preview.csv
+2026-07-11 17:05:26,181 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113522/feature_importance.csv
+2026-07-11 17:05:26,182 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113522/ml_metrics.csv
+2026-07-11 17:05:26,183 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113522/manifest.json
+2026-07-11 17:05:26,184 | INFO | DataOps run completed | run_id=20260711_113522
+2026-07-11 17:05:26,185 | INFO | Prefect run success: {'run_id': '20260711_113522', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113522'}
+2026-07-11 17:07:27,679 | INFO | DataOps run started | run_id=20260711_113727
+2026-07-11 17:07:27,681 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:07:27,695 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:07:27,696 | INFO | Data Pre-processing: starting
+2026-07-11 17:07:27,730 | INFO | Data Pre-processing: completed
+2026-07-11 17:07:27,731 | INFO | EDA: starting
+2026-07-11 17:07:31,721 | INFO | EDA: completed
+2026-07-11 17:07:31,732 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113727/summary_stats.csv
+2026-07-11 17:07:31,734 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113727/missing_values.csv
+2026-07-11 17:07:31,736 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113727/dtypes.csv
+2026-07-11 17:07:31,739 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113727/preprocessed_preview.csv
+2026-07-11 17:07:31,743 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113727/numeric_correlation.csv
+2026-07-11 17:07:31,746 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113727/categorical_target_association.csv
+2026-07-11 17:07:31,748 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113727/binned_preview.csv
+2026-07-11 17:07:31,749 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113727/feature_importance.csv
+2026-07-11 17:07:31,750 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113727/ml_metrics.csv
+2026-07-11 17:07:31,751 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113727/manifest.json
+2026-07-11 17:07:31,753 | INFO | DataOps run completed | run_id=20260711_113727
+2026-07-11 17:07:31,754 | INFO | Prefect run success: {'run_id': '20260711_113727', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113727'}
+2026-07-11 17:09:21,305 | INFO | DataOps run started | run_id=20260711_113921
+2026-07-11 17:09:21,306 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:09:21,330 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:09:21,331 | INFO | Data Pre-processing: starting
+2026-07-11 17:09:21,360 | INFO | Data Pre-processing: completed
+2026-07-11 17:09:21,360 | INFO | EDA: starting
+2026-07-11 17:09:25,602 | INFO | EDA: completed
+2026-07-11 17:09:25,620 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113921/summary_stats.csv
+2026-07-11 17:09:25,622 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113921/missing_values.csv
+2026-07-11 17:09:25,625 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113921/dtypes.csv
+2026-07-11 17:09:25,628 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113921/preprocessed_preview.csv
+2026-07-11 17:09:25,630 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113921/numeric_correlation.csv
+2026-07-11 17:09:25,633 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113921/categorical_target_association.csv
+2026-07-11 17:09:25,636 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113921/binned_preview.csv
+2026-07-11 17:09:25,639 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113921/feature_importance.csv
+2026-07-11 17:09:25,643 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113921/ml_metrics.csv
+2026-07-11 17:09:25,645 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113921/manifest.json
+2026-07-11 17:09:25,646 | INFO | DataOps run completed | run_id=20260711_113921
+2026-07-11 17:09:25,648 | INFO | Prefect run success: {'run_id': '20260711_113921', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_113921'}
+2026-07-11 17:10:30,489 | INFO | DataOps run started | run_id=20260711_114030
+2026-07-11 17:10:30,490 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:10:30,511 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:10:30,513 | INFO | Data Pre-processing: starting
+2026-07-11 17:10:30,563 | INFO | Data Pre-processing: completed
+2026-07-11 17:10:30,564 | INFO | EDA: starting
+2026-07-11 17:10:34,476 | INFO | EDA: completed
+2026-07-11 17:10:34,488 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114030/summary_stats.csv
+2026-07-11 17:10:34,490 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114030/missing_values.csv
+2026-07-11 17:10:34,492 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114030/dtypes.csv
+2026-07-11 17:10:34,494 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114030/preprocessed_preview.csv
+2026-07-11 17:10:34,496 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114030/numeric_correlation.csv
+2026-07-11 17:10:34,497 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114030/categorical_target_association.csv
+2026-07-11 17:10:34,499 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114030/binned_preview.csv
+2026-07-11 17:10:34,500 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114030/feature_importance.csv
+2026-07-11 17:10:34,501 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114030/ml_metrics.csv
+2026-07-11 17:10:34,502 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114030/manifest.json
+2026-07-11 17:10:34,503 | INFO | DataOps run completed | run_id=20260711_114030
+2026-07-11 17:10:34,504 | INFO | Prefect run success: {'run_id': '20260711_114030', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114030'}
+2026-07-11 17:11:25,275 | INFO | DataOps run started | run_id=20260711_114125
+2026-07-11 17:11:25,279 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:11:25,301 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:11:25,302 | INFO | Data Pre-processing: starting
+2026-07-11 17:11:25,361 | INFO | Data Pre-processing: completed
+2026-07-11 17:11:25,363 | INFO | EDA: starting
+2026-07-11 17:11:29,307 | INFO | EDA: completed
+2026-07-11 17:11:29,316 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114125/summary_stats.csv
+2026-07-11 17:11:29,318 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114125/missing_values.csv
+2026-07-11 17:11:29,321 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114125/dtypes.csv
+2026-07-11 17:11:29,324 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114125/preprocessed_preview.csv
+2026-07-11 17:11:29,326 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114125/numeric_correlation.csv
+2026-07-11 17:11:29,328 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114125/categorical_target_association.csv
+2026-07-11 17:11:29,331 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114125/binned_preview.csv
+2026-07-11 17:11:29,333 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114125/feature_importance.csv
+2026-07-11 17:11:29,336 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114125/ml_metrics.csv
+2026-07-11 17:11:29,337 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114125/manifest.json
+2026-07-11 17:11:29,338 | INFO | DataOps run completed | run_id=20260711_114125
+2026-07-11 17:11:29,340 | INFO | Prefect run success: {'run_id': '20260711_114125', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114125'}
+2026-07-11 17:13:28,732 | INFO | DataOps run started | run_id=20260711_114328
+2026-07-11 17:13:28,734 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:13:28,746 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:13:28,747 | INFO | Data Pre-processing: starting
+2026-07-11 17:13:28,776 | INFO | Data Pre-processing: completed
+2026-07-11 17:13:28,776 | INFO | EDA: starting
+2026-07-11 17:13:32,145 | INFO | EDA: completed
+2026-07-11 17:13:32,153 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114328/summary_stats.csv
+2026-07-11 17:13:32,155 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114328/missing_values.csv
+2026-07-11 17:13:32,157 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114328/dtypes.csv
+2026-07-11 17:13:32,159 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114328/preprocessed_preview.csv
+2026-07-11 17:13:32,161 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114328/numeric_correlation.csv
+2026-07-11 17:13:32,163 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114328/categorical_target_association.csv
+2026-07-11 17:13:32,165 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114328/binned_preview.csv
+2026-07-11 17:13:32,167 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114328/feature_importance.csv
+2026-07-11 17:13:32,169 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114328/ml_metrics.csv
+2026-07-11 17:13:32,170 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114328/manifest.json
+2026-07-11 17:13:32,171 | INFO | DataOps run completed | run_id=20260711_114328
+2026-07-11 17:13:32,171 | INFO | Prefect run success: {'run_id': '20260711_114328', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114328'}
+2026-07-11 17:17:00,032 | INFO | Starting Prefect deployment. Flow will run every 2 minutes.
+2026-07-11 17:19:05,270 | INFO | DataOps run started | run_id=20260711_114905
+2026-07-11 17:19:05,271 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:19:05,284 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:19:05,285 | INFO | Data Pre-processing: starting
+2026-07-11 17:19:05,311 | INFO | Data Pre-processing: completed
+2026-07-11 17:19:05,312 | INFO | EDA: starting
+2026-07-11 17:19:09,537 | INFO | EDA: completed
+2026-07-11 17:19:09,553 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114905/summary_stats.csv
+2026-07-11 17:19:09,555 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114905/missing_values.csv
+2026-07-11 17:19:09,556 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114905/dtypes.csv
+2026-07-11 17:19:09,558 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114905/preprocessed_preview.csv
+2026-07-11 17:19:09,560 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114905/numeric_correlation.csv
+2026-07-11 17:19:09,562 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114905/categorical_target_association.csv
+2026-07-11 17:19:09,565 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114905/binned_preview.csv
+2026-07-11 17:19:09,567 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114905/feature_importance.csv
+2026-07-11 17:19:09,569 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114905/ml_metrics.csv
+2026-07-11 17:19:09,570 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114905/manifest.json
+2026-07-11 17:19:09,571 | INFO | DataOps run completed | run_id=20260711_114905
+2026-07-11 17:19:09,572 | INFO | Prefect run success: {'run_id': '20260711_114905', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_114905'}
+2026-07-11 17:21:08,594 | INFO | DataOps run started | run_id=20260711_115108
+2026-07-11 17:21:08,596 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:21:08,608 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:21:08,609 | INFO | Data Pre-processing: starting
+2026-07-11 17:21:08,640 | INFO | Data Pre-processing: completed
+2026-07-11 17:21:08,641 | INFO | EDA: starting
+2026-07-11 17:21:11,471 | INFO | EDA: completed
+2026-07-11 17:21:11,481 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115108/summary_stats.csv
+2026-07-11 17:21:11,483 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115108/missing_values.csv
+2026-07-11 17:21:11,484 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115108/dtypes.csv
+2026-07-11 17:21:11,486 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115108/preprocessed_preview.csv
+2026-07-11 17:21:11,488 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115108/numeric_correlation.csv
+2026-07-11 17:21:11,489 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115108/categorical_target_association.csv
+2026-07-11 17:21:11,491 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115108/binned_preview.csv
+2026-07-11 17:21:11,493 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115108/feature_importance.csv
+2026-07-11 17:21:11,494 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115108/ml_metrics.csv
+2026-07-11 17:21:11,495 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115108/manifest.json
+2026-07-11 17:21:11,497 | INFO | DataOps run completed | run_id=20260711_115108
+2026-07-11 17:21:11,497 | INFO | Prefect run success: {'run_id': '20260711_115108', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115108'}
+2026-07-11 17:23:08,049 | INFO | DataOps run started | run_id=20260711_115308
+2026-07-11 17:23:08,051 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:23:08,065 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:23:08,066 | INFO | Data Pre-processing: starting
+2026-07-11 17:23:08,097 | INFO | Data Pre-processing: completed
+2026-07-11 17:23:08,098 | INFO | EDA: starting
+2026-07-11 17:23:11,809 | INFO | EDA: completed
+2026-07-11 17:23:11,820 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115308/summary_stats.csv
+2026-07-11 17:23:11,822 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115308/missing_values.csv
+2026-07-11 17:23:11,824 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115308/dtypes.csv
+2026-07-11 17:23:11,826 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115308/preprocessed_preview.csv
+2026-07-11 17:23:11,828 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115308/numeric_correlation.csv
+2026-07-11 17:23:11,831 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115308/categorical_target_association.csv
+2026-07-11 17:23:11,833 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115308/binned_preview.csv
+2026-07-11 17:23:11,835 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115308/feature_importance.csv
+2026-07-11 17:23:11,837 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115308/ml_metrics.csv
+2026-07-11 17:23:11,838 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115308/manifest.json
+2026-07-11 17:23:11,840 | INFO | DataOps run completed | run_id=20260711_115308
+2026-07-11 17:23:11,841 | INFO | Prefect run success: {'run_id': '20260711_115308', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115308'}
+2026-07-11 17:25:00,547 | INFO | DataOps run started | run_id=20260711_115500
+2026-07-11 17:25:00,549 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:25:00,571 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:25:00,572 | INFO | Data Pre-processing: starting
+2026-07-11 17:25:00,627 | INFO | Data Pre-processing: completed
+2026-07-11 17:25:00,628 | INFO | EDA: starting
+2026-07-11 17:25:03,810 | INFO | EDA: completed
+2026-07-11 17:25:03,818 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115500/summary_stats.csv
+2026-07-11 17:25:03,819 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115500/missing_values.csv
+2026-07-11 17:25:03,821 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115500/dtypes.csv
+2026-07-11 17:25:03,823 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115500/preprocessed_preview.csv
+2026-07-11 17:25:03,824 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115500/numeric_correlation.csv
+2026-07-11 17:25:03,825 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115500/categorical_target_association.csv
+2026-07-11 17:25:03,827 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115500/binned_preview.csv
+2026-07-11 17:25:03,828 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115500/feature_importance.csv
+2026-07-11 17:25:03,829 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115500/ml_metrics.csv
+2026-07-11 17:25:03,830 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115500/manifest.json
+2026-07-11 17:25:03,830 | INFO | DataOps run completed | run_id=20260711_115500
+2026-07-11 17:25:03,831 | INFO | Prefect run success: {'run_id': '20260711_115500', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115500'}
+2026-07-11 17:27:01,509 | INFO | DataOps run started | run_id=20260711_115701
+2026-07-11 17:27:01,510 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:27:01,530 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:27:01,531 | INFO | Data Pre-processing: starting
+2026-07-11 17:27:01,562 | INFO | Data Pre-processing: completed
+2026-07-11 17:27:01,563 | INFO | EDA: starting
+2026-07-11 17:27:05,172 | INFO | EDA: completed
+2026-07-11 17:27:05,180 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115701/summary_stats.csv
+2026-07-11 17:27:05,182 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115701/missing_values.csv
+2026-07-11 17:27:05,184 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115701/dtypes.csv
+2026-07-11 17:27:05,186 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115701/preprocessed_preview.csv
+2026-07-11 17:27:05,188 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115701/numeric_correlation.csv
+2026-07-11 17:27:05,191 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115701/categorical_target_association.csv
+2026-07-11 17:27:05,193 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115701/binned_preview.csv
+2026-07-11 17:27:05,195 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115701/feature_importance.csv
+2026-07-11 17:27:05,197 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115701/ml_metrics.csv
+2026-07-11 17:27:05,198 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115701/manifest.json
+2026-07-11 17:27:05,199 | INFO | DataOps run completed | run_id=20260711_115701
+2026-07-11 17:27:05,200 | INFO | Prefect run success: {'run_id': '20260711_115701', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115701'}
+2026-07-11 17:29:00,404 | INFO | DataOps run started | run_id=20260711_115900
+2026-07-11 17:29:00,405 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:29:00,420 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:29:00,421 | INFO | Data Pre-processing: starting
+2026-07-11 17:29:00,451 | INFO | Data Pre-processing: completed
+2026-07-11 17:29:00,451 | INFO | EDA: starting
+2026-07-11 17:29:03,428 | INFO | EDA: completed
+2026-07-11 17:29:03,439 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115900/summary_stats.csv
+2026-07-11 17:29:03,441 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115900/missing_values.csv
+2026-07-11 17:29:03,443 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115900/dtypes.csv
+2026-07-11 17:29:03,446 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115900/preprocessed_preview.csv
+2026-07-11 17:29:03,448 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115900/numeric_correlation.csv
+2026-07-11 17:29:03,449 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115900/categorical_target_association.csv
+2026-07-11 17:29:03,451 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115900/binned_preview.csv
+2026-07-11 17:29:03,452 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115900/feature_importance.csv
+2026-07-11 17:29:03,454 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115900/ml_metrics.csv
+2026-07-11 17:29:03,455 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115900/manifest.json
+2026-07-11 17:29:03,455 | INFO | DataOps run completed | run_id=20260711_115900
+2026-07-11 17:29:03,456 | INFO | Prefect run success: {'run_id': '20260711_115900', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_115900'}
+2026-07-11 17:31:06,242 | INFO | DataOps run started | run_id=20260711_120106
+2026-07-11 17:31:06,243 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:31:06,255 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:31:06,256 | INFO | Data Pre-processing: starting
+2026-07-11 17:31:06,285 | INFO | Data Pre-processing: completed
+2026-07-11 17:31:06,285 | INFO | EDA: starting
+2026-07-11 17:31:09,122 | INFO | EDA: completed
+2026-07-11 17:31:09,132 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120106/summary_stats.csv
+2026-07-11 17:31:09,134 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120106/missing_values.csv
+2026-07-11 17:31:09,136 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120106/dtypes.csv
+2026-07-11 17:31:09,138 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120106/preprocessed_preview.csv
+2026-07-11 17:31:09,139 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120106/numeric_correlation.csv
+2026-07-11 17:31:09,141 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120106/categorical_target_association.csv
+2026-07-11 17:31:09,142 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120106/binned_preview.csv
+2026-07-11 17:31:09,144 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120106/feature_importance.csv
+2026-07-11 17:31:09,145 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120106/ml_metrics.csv
+2026-07-11 17:31:09,146 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120106/manifest.json
+2026-07-11 17:31:09,147 | INFO | DataOps run completed | run_id=20260711_120106
+2026-07-11 17:31:09,148 | INFO | Prefect run success: {'run_id': '20260711_120106', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120106'}
+2026-07-11 17:33:05,084 | INFO | DataOps run started | run_id=20260711_120305
+2026-07-11 17:33:05,085 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:33:05,100 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:33:05,101 | INFO | Data Pre-processing: starting
+2026-07-11 17:33:05,128 | INFO | Data Pre-processing: completed
+2026-07-11 17:33:05,129 | INFO | EDA: starting
+2026-07-11 17:33:08,330 | INFO | EDA: completed
+2026-07-11 17:33:08,340 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120305/summary_stats.csv
+2026-07-11 17:33:08,343 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120305/missing_values.csv
+2026-07-11 17:33:08,345 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120305/dtypes.csv
+2026-07-11 17:33:08,347 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120305/preprocessed_preview.csv
+2026-07-11 17:33:08,349 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120305/numeric_correlation.csv
+2026-07-11 17:33:08,350 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120305/categorical_target_association.csv
+2026-07-11 17:33:08,352 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120305/binned_preview.csv
+2026-07-11 17:33:08,354 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120305/feature_importance.csv
+2026-07-11 17:33:08,356 | INFO | Saved artifact: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120305/ml_metrics.csv
+2026-07-11 17:33:08,358 | INFO | Saved run manifest: /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120305/manifest.json
+2026-07-11 17:33:08,359 | INFO | DataOps run completed | run_id=20260711_120305
+2026-07-11 17:33:08,360 | INFO | Prefect run success: {'run_id': '20260711_120305', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/runs/20260711_120305'}

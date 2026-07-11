@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.prefect/
+outputs/mlflow.db
+outputs/mlflow_artifacts/

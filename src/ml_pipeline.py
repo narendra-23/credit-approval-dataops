@@ -83,39 +83,25 @@ def compute_metrics(y_true: pd.Series, y_pred: pd.Series, y_prob: pd.Series) -> 
     }
 
 
-def run_ml_pipeline(project_root: Path | None = None) -> Dict[str, str]:
-    root = project_root or Path(__file__).resolve().parents[1]
-    csv_path = resolve_dataset_path(root)
-
-    logs_dir = root / "logs"
-    outputs_dir = root / "outputs"
-    runs_dir = outputs_dir / "ml_runs"
-    models_dir = outputs_dir / "models"
-
-    logs_dir.mkdir(parents=True, exist_ok=True)
-    runs_dir.mkdir(parents=True, exist_ok=True)
-    models_dir.mkdir(parents=True, exist_ok=True)
-
-    logger = setup_ml_logger(logs_dir / "ml_pipeline.log")
-
-    run_id = datetime.utcnow().strftime("%Y%m%d_%H%M%S")
-    run_dir = runs_dir / run_id
-    run_dir.mkdir(parents=True, exist_ok=True)
-
-    logger.info("ML run started | run_id=%s", run_id)
-
-    raw_df = load_dataset(csv_path, logger)
-    processed_df, _ = preprocess_data(raw_df, logger)
-
+def split_dataset(processed_df: pd.DataFrame):
     X = processed_df.drop(columns=[TARGET_COLUMN])
     y = processed_df[TARGET_COLUMN]
-
     categorical_columns = [c for c in X.columns if c not in NUMERIC_COLUMNS]
 
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=0.30, random_state=42, stratify=y
     )
+    return X_train, X_test, y_train, y_test, categorical_columns
 
+
+def train_and_evaluate_models(
+    X_train: pd.DataFrame,
+    X_test: pd.DataFrame,
+    y_train: pd.Series,
+    y_test: pd.Series,
+    categorical_columns: List[str],
+    logger: logging.Logger,
+):
     logger.info(
         "Train/test split complete | train_shape=%s test_shape=%s",
         X_train.shape,
@@ -135,11 +121,35 @@ def run_ml_pipeline(project_root: Path | None = None) -> Dict[str, str]:
         metrics = compute_metrics(y_test, y_pred, y_prob)
         rows.append({"model": model_name, **metrics})
 
+    comparison_df = pd.DataFrame(rows).sort_values(by="f1", ascending=False).reset_index(drop=True)
+    return models, comparison_df
+
+
+def persist_ml_run_artifacts(
+    root: Path,
+    run_id: str,
+    csv_path: Path,
+    raw_df: pd.DataFrame,
+    X_train: pd.DataFrame,
+    X_test: pd.DataFrame,
+    models: Dict[str, Pipeline],
+    comparison_df: pd.DataFrame,
+    logger: logging.Logger,
+) -> Dict[str, str]:
+    outputs_dir = root / "outputs"
+    runs_dir = outputs_dir / "ml_runs"
+    models_dir = outputs_dir / "models"
+    run_dir = runs_dir / run_id
+
+    runs_dir.mkdir(parents=True, exist_ok=True)
+    models_dir.mkdir(parents=True, exist_ok=True)
+    run_dir.mkdir(parents=True, exist_ok=True)
+
+    for model_name, model in models.items():
         model_path = models_dir / f"{run_id}_{model_name}.joblib"
         joblib.dump(model, model_path)
         logger.info("Saved model=%s at %s", model_name, model_path)
 
-    comparison_df = pd.DataFrame(rows).sort_values(by="f1", ascending=False).reset_index(drop=True)
     comparison_df.to_csv(run_dir / "model_comparison.csv", index=False)
 
     best_model_row = comparison_df.iloc[0]
@@ -179,6 +189,30 @@ def run_ml_pipeline(project_root: Path | None = None) -> Dict[str, str]:
         "run_dir": str(run_dir),
         "best_model": str(best_model_row["model"]),
     }
+
+
+def run_ml_pipeline(project_root: Path | None = None) -> Dict[str, str]:
+    root = project_root or Path(__file__).resolve().parents[1]
+    csv_path = resolve_dataset_path(root)
+
+    logs_dir = root / "logs"
+    logs_dir.mkdir(parents=True, exist_ok=True)
+    logger = setup_ml_logger(logs_dir / "ml_pipeline.log")
+
+    run_id = datetime.utcnow().strftime("%Y%m%d_%H%M%S")
+    logger.info("ML run started | run_id=%s", run_id)
+
+    raw_df = load_dataset(csv_path, logger)
+    processed_df, _ = preprocess_data(raw_df, logger)
+
+    X_train, X_test, y_train, y_test, categorical_columns = split_dataset(processed_df)
+    models, comparison_df = train_and_evaluate_models(
+        X_train, X_test, y_train, y_test, categorical_columns, logger
+    )
+
+    return persist_ml_run_artifacts(
+        root, run_id, csv_path, raw_df, X_train, X_test, models, comparison_df, logger
+    )
 
 
 if __name__ == "__main__":
