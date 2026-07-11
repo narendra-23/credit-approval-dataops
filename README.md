@@ -103,9 +103,20 @@ You can deploy this Streamlit app to Streamlit Community Cloud or any VM/contain
 
 From project root (`credit_approval_dataops`):
 
+Create and activate a virtual environment (one-time setup):
+
 ```bash
-/usr/bin/python3 -m pip install -r requirements.txt
+python3 -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
 ```
+
+Install dependencies (with the venv activated):
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+All commands below assume the venv is activated. Run `deactivate` to leave it.
 
 Ensure dataset is present at:
 
@@ -116,13 +127,30 @@ credit_approval_dataops/data/credit_approval.csv
 ## Run Once
 
 ```bash
-/usr/bin/python3 src/run_once.py
+python src/run_once.py
 ```
+
+## Prefect UI
+
+`scheduler.py` and `ml_scheduler.py` both default `PREFECT_HOME` to a project-local `.prefect/`
+folder (unless you've already exported `PREFECT_HOME` yourself), so they never collide with
+whatever Prefect version/database lives in your global `~/.prefect`.
+
+Start a local Prefect server (keep this running in its own terminal):
+
+```bash
+export PREFECT_HOME="$(pwd)/.prefect"
+prefect server start
+```
+
+Open **http://127.0.0.1:4200** to see flows, deployments, and flow runs (`credit-dataops-flow` and
+`credit-mlops-flow`). Any other terminal running `scheduler.py` / `ml_scheduler.py` will automatically
+use the same `.prefect/` folder; if the server above is running, those flow runs will show up in the UI.
 
 ## Start 2-Minute Scheduler
 
 ```bash
-/usr/bin/python3 src/scheduler.py
+python src/scheduler.py
 ```
 
 This uses Prefect flow deployment with a 2-minute interval.
@@ -130,20 +158,65 @@ This uses Prefect flow deployment with a 2-minute interval.
 ## Run Scheduler Once (No Recurring Schedule)
 
 ```bash
-/usr/bin/python3 src/scheduler.py --once
+python src/scheduler.py --once
 ```
 
 ## Start Dashboard
 
 ```bash
-/usr/bin/python3 -m streamlit run dashboard/app.py
+python -m streamlit run dashboard/app.py
 ```
 
 ## Run ML Pipeline Once (Sub-Objective 2)
 
 ```bash
-/usr/bin/python3 src/run_ml_once.py
+python src/run_ml_once.py
 ```
+
+## Run ML Pipeline via Prefect + MLflow
+
+`src/ml_scheduler.py` runs the ML pipeline as a Prefect flow with five explicit steps:
+
+```
+Prefect
+  -> Load Dataset
+  -> Clean Dataset
+  -> Train Model
+  -> Log to MLflow (parameters, metrics, model)
+  -> Register Best Model
+```
+
+The existing `outputs/ml_runs/<run_id>/*.csv` and `outputs/models/*.joblib` artifacts are still written
+(unchanged), and MLflow tracking is additive on top:
+
+- Tracking store: `outputs/mlflow.db` (SQLite)
+- Artifact store: `outputs/mlflow_artifacts/`
+- Experiment: `credit-approval-mlops`
+- Registered model: `credit-approval-model` (a new version is registered each run from whichever
+  model wins on F1)
+
+Run once:
+
+```bash
+python src/ml_scheduler.py --once
+```
+
+Or start a recurring Prefect schedule (default every 10 minutes):
+
+```bash
+python src/ml_scheduler.py
+```
+
+Interval is configurable with `--interval-minutes`.
+
+Inspect tracked runs and registered models with the MLflow UI:
+
+```bash
+python -m mlflow ui --backend-store-uri sqlite:///outputs/mlflow.db --port 5001
+```
+
+Open **http://127.0.0.1:5001** to browse experiments, runs, logged params/metrics/models, and the
+`credit-approval-model` registry.
 
 ## Sub-Objective 3: API Access
 
@@ -177,13 +250,13 @@ This uses Prefect flow deployment with a 2-minute interval.
 ### Run API Service
 
 ```bash
-/usr/bin/python3 -m uvicorn api.app:app --host 0.0.0.0 --port 8001
+python -m uvicorn api.app:app --host 0.0.0.0 --port 8001
 ```
 
 ### Fetch and Print API Details (for screenshot/report)
 
 ```bash
-/usr/bin/python3 src/fetch_api_details.py
+python src/fetch_api_details.py
 ```
 
 The script prints 7 API-derived details, which satisfies the requirement of at least four.

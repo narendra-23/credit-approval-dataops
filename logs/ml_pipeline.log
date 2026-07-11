@@ -20,3 +20,116 @@
 2026-07-10 18:39:26,505 | INFO | Training model=random_forest
 2026-07-10 18:39:26,943 | INFO | Saved model=random_forest at /Users/nyerra/Downloads/credit_approval_dataops/outputs/models/20260710_130926_random_forest.joblib
 2026-07-10 18:39:26,951 | INFO | ML run completed | run_id=20260710_130926 | best_model=random_forest
+2026-07-11 16:23:29,900 | INFO | ML run started | run_id=20260711_105329
+2026-07-11 16:23:29,901 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 16:23:29,907 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 16:23:29,907 | INFO | Data Pre-processing: starting
+2026-07-11 16:23:29,921 | INFO | Data Pre-processing: completed
+2026-07-11 16:23:29,923 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-11 16:23:29,923 | INFO | Training model=logistic_regression
+2026-07-11 16:23:29,999 | INFO | Saved model=logistic_regression at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_105329_logistic_regression.joblib
+2026-07-11 16:23:30,000 | INFO | Training model=random_forest
+2026-07-11 16:23:30,427 | INFO | Saved model=random_forest at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_105329_random_forest.joblib
+2026-07-11 16:23:30,432 | INFO | ML run completed | run_id=20260711_105329 | best_model=random_forest
+2026-07-11 16:23:30,433 | INFO | Prefect ML run success: {'run_id': '20260711_105329', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/ml_runs/20260711_105329', 'best_model': 'random_forest'}
+2026-07-11 16:28:37,341 | INFO | ML run started | run_id=20260711_105837
+2026-07-11 16:28:37,341 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 16:28:37,346 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 16:28:37,346 | INFO | Data Pre-processing: starting
+2026-07-11 16:28:37,360 | INFO | Data Pre-processing: completed
+2026-07-11 16:28:37,362 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-11 16:28:37,362 | INFO | Training model=logistic_regression
+2026-07-11 16:28:37,397 | INFO | Training model=random_forest
+2026-07-11 16:28:37,739 | INFO | Saved model=logistic_regression at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_105837_logistic_regression.joblib
+2026-07-11 16:28:37,815 | INFO | Saved model=random_forest at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_105837_random_forest.joblib
+2026-07-11 16:28:37,819 | INFO | ML run completed | run_id=20260711_105837 | best_model=random_forest
+2026-07-11 16:30:17,856 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 16:30:17,863 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 16:30:17,922 | INFO | Data Pre-processing: starting
+2026-07-11 16:30:17,936 | INFO | Data Pre-processing: completed
+2026-07-11 16:30:17,996 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-11 16:30:17,996 | INFO | Training model=logistic_regression
+2026-07-11 16:30:18,039 | INFO | Training model=random_forest
+2026-07-11 16:30:18,440 | INFO | Saved model=logistic_regression at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_110018_logistic_regression.joblib
+2026-07-11 16:30:18,515 | INFO | Saved model=random_forest at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_110018_random_forest.joblib
+2026-07-11 16:30:18,519 | INFO | ML run completed | run_id=20260711_110018 | best_model=random_forest
+2026-07-11 16:30:24,633 | INFO | Prefect ML run success: {'run_id': '20260711_110018', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/ml_runs/20260711_110018', 'best_model': 'random_forest', 'mlflow_registered_model': {'name': 'credit-approval-model', 'version': 1, 'model': 'random_forest'}}
+2026-07-11 16:57:29,327 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 16:57:29,336 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 16:57:29,440 | INFO | Data Pre-processing: starting
+2026-07-11 16:57:29,468 | INFO | Data Pre-processing: completed
+2026-07-11 16:57:29,580 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-11 16:57:29,581 | INFO | Training model=logistic_regression
+2026-07-11 16:57:29,945 | INFO | Training model=random_forest
+2026-07-11 16:57:30,927 | INFO | Saved model=logistic_regression at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_112730_logistic_regression.joblib
+2026-07-11 16:57:31,143 | INFO | Saved model=random_forest at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_112730_random_forest.joblib
+2026-07-11 16:57:31,153 | INFO | ML run completed | run_id=20260711_112730 | best_model=random_forest
+2026-07-11 16:57:42,709 | INFO | Prefect ML run success: {'run_id': '20260711_112730', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/ml_runs/20260711_112730', 'best_model': 'random_forest', 'mlflow_registered_model': {'name': 'credit-approval-model', 'version': 2, 'model': 'random_forest'}}
+2026-07-11 17:02:26,954 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:02:26,969 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:02:27,071 | INFO | Data Pre-processing: starting
+2026-07-11 17:02:27,099 | INFO | Data Pre-processing: completed
+2026-07-11 17:02:27,202 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-11 17:02:27,203 | INFO | Training model=logistic_regression
+2026-07-11 17:02:27,282 | INFO | Training model=random_forest
+2026-07-11 17:02:28,062 | INFO | Saved model=logistic_regression at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_113228_logistic_regression.joblib
+2026-07-11 17:02:28,226 | INFO | Saved model=random_forest at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_113228_random_forest.joblib
+2026-07-11 17:02:28,236 | INFO | ML run completed | run_id=20260711_113228 | best_model=random_forest
+2026-07-11 17:02:37,713 | INFO | Prefect ML run success: {'run_id': '20260711_113228', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/ml_runs/20260711_113228', 'best_model': 'random_forest', 'mlflow_registered_model': {'name': 'credit-approval-model', 'version': 3, 'model': 'random_forest'}}
+2026-07-11 17:02:58,290 | INFO | Starting Prefect deployment. ML flow will run every 10 minutes.
+2026-07-11 17:11:22,385 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:11:22,406 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:11:22,582 | INFO | Data Pre-processing: starting
+2026-07-11 17:11:22,616 | INFO | Data Pre-processing: completed
+2026-07-11 17:11:22,775 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-11 17:11:22,776 | INFO | Training model=logistic_regression
+2026-07-11 17:11:23,429 | INFO | Training model=random_forest
+2026-07-11 17:11:24,464 | INFO | Saved model=logistic_regression at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_114124_logistic_regression.joblib
+2026-07-11 17:11:24,646 | INFO | Saved model=random_forest at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_114124_random_forest.joblib
+2026-07-11 17:11:24,654 | INFO | ML run completed | run_id=20260711_114124 | best_model=random_forest
+2026-07-11 17:11:37,763 | INFO | Prefect ML run success: {'run_id': '20260711_114124', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/ml_runs/20260711_114124', 'best_model': 'random_forest', 'mlflow_registered_model': {'name': 'credit-approval-model', 'version': 4, 'model': 'random_forest'}}
+2026-07-11 17:12:58,410 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:12:58,418 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:12:58,477 | INFO | Data Pre-processing: starting
+2026-07-11 17:12:58,493 | INFO | Data Pre-processing: completed
+2026-07-11 17:12:58,555 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-11 17:12:58,555 | INFO | Training model=logistic_regression
+2026-07-11 17:12:58,624 | INFO | Training model=random_forest
+2026-07-11 17:12:59,164 | INFO | Saved model=logistic_regression at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_114259_logistic_regression.joblib
+2026-07-11 17:12:59,303 | INFO | Saved model=random_forest at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_114259_random_forest.joblib
+2026-07-11 17:12:59,311 | INFO | ML run completed | run_id=20260711_114259 | best_model=random_forest
+2026-07-11 17:13:10,729 | INFO | Prefect ML run success: {'run_id': '20260711_114259', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/ml_runs/20260711_114259', 'best_model': 'random_forest', 'mlflow_registered_model': {'name': 'credit-approval-model', 'version': 5, 'model': 'random_forest'}}
+2026-07-11 17:18:05,531 | INFO | Starting Prefect deployment. ML flow will run every 10 minutes.
+2026-07-11 17:19:11,317 | INFO | ML run started | run_id=20260711_114911
+2026-07-11 17:19:11,318 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:19:11,325 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:19:11,325 | INFO | Data Pre-processing: starting
+2026-07-11 17:19:11,366 | INFO | Data Pre-processing: completed
+2026-07-11 17:19:11,370 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-11 17:19:11,370 | INFO | Training model=logistic_regression
+2026-07-11 17:19:11,564 | INFO | Training model=random_forest
+2026-07-11 17:19:12,260 | INFO | Saved model=logistic_regression at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_114911_logistic_regression.joblib
+2026-07-11 17:19:12,524 | INFO | Saved model=random_forest at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_114911_random_forest.joblib
+2026-07-11 17:19:12,535 | INFO | ML run completed | run_id=20260711_114911 | best_model=random_forest
+2026-07-11 17:20:34,479 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:20:34,492 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:20:34,628 | INFO | Data Pre-processing: starting
+2026-07-11 17:20:34,685 | INFO | Data Pre-processing: completed
+2026-07-11 17:20:34,909 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-11 17:20:34,910 | INFO | Training model=logistic_regression
+2026-07-11 17:20:35,156 | INFO | Training model=random_forest
+2026-07-11 17:20:36,105 | INFO | Saved model=logistic_regression at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_115036_logistic_regression.joblib
+2026-07-11 17:20:36,302 | INFO | Saved model=random_forest at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_115036_random_forest.joblib
+2026-07-11 17:20:36,311 | INFO | ML run completed | run_id=20260711_115036 | best_model=random_forest
+2026-07-11 17:20:49,838 | INFO | Prefect ML run success: {'run_id': '20260711_115036', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/ml_runs/20260711_115036', 'best_model': 'random_forest', 'mlflow_registered_model': {'name': 'credit-approval-model', 'version': 6, 'model': 'random_forest'}}
+2026-07-11 17:28:17,258 | INFO | Data Ingestion: reading dataset from /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/data/credit_approval.csv
+2026-07-11 17:28:17,269 | INFO | Data Ingestion: dataset shape=(690, 16)
+2026-07-11 17:28:17,372 | INFO | Data Pre-processing: starting
+2026-07-11 17:28:17,398 | INFO | Data Pre-processing: completed
+2026-07-11 17:28:17,494 | INFO | Train/test split complete | train_shape=(483, 15) test_shape=(207, 15)
+2026-07-11 17:28:17,494 | INFO | Training model=logistic_regression
+2026-07-11 17:28:17,627 | INFO | Training model=random_forest
+2026-07-11 17:28:18,307 | INFO | Saved model=logistic_regression at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_115818_logistic_regression.joblib
+2026-07-11 17:28:18,453 | INFO | Saved model=random_forest at /Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/models/20260711_115818_random_forest.joblib
+2026-07-11 17:28:18,463 | INFO | ML run completed | run_id=20260711_115818 | best_model=random_forest
+2026-07-11 17:28:30,504 | INFO | Prefect ML run success: {'run_id': '20260711_115818', 'run_dir': '/Users/priji/Library/CloudStorage/GoogleDrive-2024ad05222@wilp.bits-pilani.ac.in/My Drive/Colab Notebooks/apicns/credit-approval-dataops/outputs/ml_runs/20260711_115818', 'best_model': 'random_forest', 'mlflow_registered_model': {'name': 'credit-approval-model', 'version': 7, 'model': 'random_forest'}}
